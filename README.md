@@ -6,5 +6,4 @@ Por aqui, vou compartilhar projetos que desenvolvi durante meus estudos. Atualme
 
 Também tenho experiência como estagiário de RPA, utilizando o **UiPath**.
 
-- **Certificação:** Microsoft Azure Fundamentals (AZ-900)
 - **LinkedIn:** [Gustavo Marx Albano](https://www.linkedin.com/in/gustavomarxalb/)
